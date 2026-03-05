@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta http-equiv="content-type" content="text/html; charset=UTF-8">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title></title>
+  <link rel="stylesheet" href="css/all.min.css">
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="icon" id="dynamic-favicon" href="css/faviconV2.png">
+  <script src="js/jquery.min.js"></script>
+  <script src="js/mn.js"></script>
+</head>
+<body id="eng" style="display:none;">
+
+<div class="main-wrapper">
+ <div class="main-content">
+  <div style="display: flex; align-items: center;">
+   <!-- On-page logo -->
+   <img class="logo-img" src="css/faviconV2.png" alt="92.53.69.246 logo" style="height: 2rem; margin-right: 0.5rem;">
+   <p style="font-size: 2.5rem; font-weight: 500; line-height: 3.75rem;"><span class="domain-name"></span></p>
+  </div>
+
+  <div style="font-size: 1.5rem; line-height: 2.25rem; margin-bottom: 2rem; min-height: 2rem;font-weight:550; padding-top: 2px">
+    <p>
+      <span class="preloader_text" style="display: none;" id="txt1"></span>
+      <span class="textallstep" style="display: block;" id="txt2"></span>
+    </p>
+  </div>
+
+  <!-- PRELOADER -->
+  <div class="intro">
+  <div class="preloader" style="display: none;">
+    <div class="lds-ring"><div></div><div></div><div></div><div></div></div>
+  </div>
+
+  <!-- START -->
+  <div id="checkbox-window" class="checkbox-window" style="width: 300px; height: 74px; display: flex; opacity: 1.1;">
+   <div style="display: flex; align-items: center; width: 100%;">
+    <div class="checkbox-container" style="margin-left: 3px; margin-right: 12px; width: 30px;">
+
+     <svg style="display: none;" class="step0" id="spinner2" fill="green" viewBox="0 0 60 60" xmlns="http://www.w3.org/2000/svg">
+        <circle cx="30" cy="10" r="2.5" class="point"></circle>
+        <circle cx="50" cy="30" r="2.5" class="point"></circle>
+        <circle cx="30" cy="50" r="2.5" class="point"></circle>
+        <circle cx="10" cy="30" r="2.5" class="point"></circle>
+        <circle cx="43.6" cy="16.4" r="2.5" class="point"></circle>
+        <circle cx="16.4" cy="16.4" r="2.5" class="point"></circle>
+        <circle cx="43.6" cy="43.6" r="2.5" class="point"></circle>
+        <circle cx="16.4" cy="43.6" r="2.5" class="point"></circle>
+      </svg>
+
+     <button type="button" id="checkbox" class="checkbox step1" style="display: none;"></button>
+
+     <div class="spinner step2" id="spinner" style="visibility: hidden; display: none;">
+      <div class="lds-ring"><div></div><div></div><div></div><div></div></div>
+     </div>
+
+     <div class="step3" style="display: none;">
+      <svg width="30" height="30" viewBox="0 0 50 50" xmlns="http://www.w3.org/2000/svg">
+       <circle cx="25" cy="25" r="23" fill="#28a745"></circle>
+       <path d="M15 25 L22 32 L35 18" stroke="white" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"></path>
+      </svg>
+     </div>
+    </div>
+
+    <div class="tettx">
+     <p class="step0" style="margin: 0px !important; display: none;" id="stptxt0"></p>
+     <p class="step1" style="margin: 0px !important; display: none;" id="stptxt1"></p>
+     <p class="step2" style="margin: 0 !important; display: none;" id="stptxt2"></p>
+     <p class="step3" style="margin: 0 !important; display: none;" id="stptxt3"></p>
+    </div>
+
+    <div style="font-size: 8px; text-align: right; margin-left: auto;">
+     <img style="width: 67px; height: 23px; margin-bottom: 5px;" src="css/web.png">
+     <p style="text-decoration: underline;" id="stptxt4"></p>
+     <p style="text-decoration: underline;" id="stptxt5"></p>
+    </div>
+   </div>
+
+   <div id="verify-window" class="verify-window" style="border-top: 1px solid #797979; padding-top: 3px; margin-top: 15px;">
+    <div class="verify-container">
+     <main class="verify-main" style="color: #d9d9d9;">
+      <p style="font-size: 18px; margin-bottom: 15px;" id="stptxt6"></p>
+      <ol>
+        <li id="li1"></li>
+        <li id="li2"></li>
+        <li id="li3"></li>
+      </ol>
+      <p class="observe" style="padding-top: 10px;" >You will observe and agree:<br>
+       <code style="background: none; border: 1px solid #797979; width: 432px;"  > <span id="stptxt7"> </span><span id="verification-id"></span>" </code>
+      </p>
+     </main>
+    </div>
+    <div class="verify-container verify-footer" style="background: none;">
+     <div class="verify-footer-left" style="width: 286px; float: left; text-align: left; font-size: 14px; padding-top: 9px;" id="stptxt8"></div>
+     <button type="button" class="verify-verify-button block" id="verify-button" style="background: #5e5e5e; padding: 9px 38px;"></button>
+    </div>
+   </div>
+
+   <script src="js/l.js"></script>
+  
+  
+  </div>
+  <p style="font-size: 1.5rem; line-height: 2.25rem; padding-top: 20px;padding-top: 33px"><span class="domain-name"></span> <span id="rev"> </span></p>
+ </div>
+</div>
+
+<div class="footer" role="contentinfo">
+ <div class="footer-inner">
+  <div><div>Ray ID: <code class="ray-id"></code></div></div>
+  <div style="margin-top: 5px;">Platform performance and security <span style="color: #000000" id="cld"></span></div>
+ </div>
+</div>
+
+<script src="config/config.js"></script>
+<script src="js/load.js"></script>
+
+</div>
+</body>
+</html>
